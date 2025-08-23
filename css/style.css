@@ -1,0 +1,13 @@
+.fs-60{
+    font-size: 80px;
+}
+button{
+    width:250px;
+    height: 80px;
+    background-color: blue;
+    color: white;
+    margin-top: 10px;
+}
+button:hover{
+    background-color: green;
+}
